@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Theme Store Pro",
+  "description": "Free Themes, Icons, Fonts \u0026 Home Screen Customization Studio for Oppo ColorOS, Vivo OriginOS \u0026 Android 10-16 devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
